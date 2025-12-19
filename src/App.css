@@ -1,0 +1,11 @@
+label {
+  color: white;
+}
+input {
+  border-radius: 10px;
+}
+span {
+  font-size: 14px;
+  margin-top: 4px;
+  color: red;
+}
